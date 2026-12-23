@@ -1,11 +1,12 @@
 import { ServiceStorageService } from './../../../000_core/service/service-storage.service';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 
 @Component({
     selector: 'app-edit-mode-page',
     templateUrl: './edit-mode-page.component.html',
     styleUrl: './edit-mode-page.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class EditModePageComponent {

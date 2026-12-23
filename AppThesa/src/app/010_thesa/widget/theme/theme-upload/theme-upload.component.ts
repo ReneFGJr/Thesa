@@ -1,13 +1,14 @@
 import { LanguageService } from '../../../../000_core/service/language.service';
 import { ServiceThesaService } from './../../../../000_core/service/service-thesa.service';
 import { HttpClient, HttpEvent, HttpEventType } from '@angular/common/http';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { environment } from '../../../../../environments/environment';
 
 @Component({
   selector: 'app-theme-upload',
   standalone: false,
   templateUrl: './theme-upload.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './theme-upload.component.scss',
 })
 export class ThemeUploadComponent {

@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { AuthService } from '../../000_core/service/auth.service';
 import { SocialService } from '../../000_core/service/social.service';
 
@@ -6,6 +6,7 @@ import { SocialService } from '../../000_core/service/social.service';
   selector: 'app-perfil',
   templateUrl: './perfil.component.html',
   styleUrl: './perfil.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class PerfilComponent implements OnInit {

@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../../000_core/service/language.service';
-import { ChangeDetectorRef, Component, EventEmitter, Input, Output } from '@angular/core';
+import { ChangeDetectorRef, Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup } from '@angular/forms';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../../000_core/service/service-storage.service';
@@ -8,6 +8,7 @@ import { ServiceStorageService } from '../../../../000_core/service/service-stor
   selector: 'app-config-visibility',
   templateUrl: './config-visibility.component.html',
   styleUrl: './config-visibility.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ConfigVisibilityComponent {

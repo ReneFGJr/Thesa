@@ -3,24 +3,24 @@
     <div class="col-12 col-lg-12 col-md-12 col-sm-12">
       <app-term-label
         (action)="action($event)"
-        [termID]="data?.c_concept"
-        [terms]="data?.prefLabel"
+        [termID]="$safeNavigationMigration(data?.c_concept)"
+        [terms]="$safeNavigationMigration(data?.prefLabel)"
         [label]="'prefLabel'"
         [thesaID]="data.c_th"
         [editMode]="editMode"
       ></app-term-label>
       <app-term-label
         (action)="action($event)"
-        [termID]="data?.c_concept"
-        [terms]="data?.altLabel"
+        [termID]="$safeNavigationMigration(data?.c_concept)"
+        [terms]="$safeNavigationMigration(data?.altLabel)"
         [label]="'altLabel'"
         [thesaID]="data.c_th"
         [editMode]="editMode"
       ></app-term-label>
       <app-term-label
         (action)="action($event)"
-        [termID]="data?.c_concept"
-        [terms]="data?.hiddenLabel"
+        [termID]="$safeNavigationMigration(data?.c_concept)"
+        [terms]="$safeNavigationMigration(data?.hiddenLabel)"
         [label]="'hiddenLabel'"
         [thesaID]="data.c_th"
         [editMode]="editMode"

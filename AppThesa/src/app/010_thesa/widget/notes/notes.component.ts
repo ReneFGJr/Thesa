@@ -7,6 +7,7 @@ import {
   ElementRef,
   AfterViewInit,
   OnInit,
+  ChangeDetectionStrategy
 } from '@angular/core';
 import { Offcanvas } from 'bootstrap';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
@@ -16,6 +17,7 @@ import { LanguageService } from '../../../000_core/service/language.service';
 @Component({
     selector: 'app-notes-show',
     templateUrl: './notes.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class NotesComponent implements OnInit, AfterViewInit {

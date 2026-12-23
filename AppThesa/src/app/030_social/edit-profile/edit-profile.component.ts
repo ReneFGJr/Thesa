@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { AuthService } from '../../000_core/service/auth.service';
 import { SocialService } from '../../000_core/service/social.service';
@@ -7,6 +7,7 @@ import { SocialService } from '../../000_core/service/social.service';
   selector: 'app-edit-profile',
   templateUrl: './edit-profile.component.html',
   styleUrl: './edit-profile.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class EditProfileComponent implements OnInit {

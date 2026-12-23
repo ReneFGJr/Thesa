@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { environment } from '../../../../environments/environment';
 import { LanguageService, Language } from '../../../000_core/service/language.service';
 
@@ -91,7 +91,8 @@ const copy: Record<Language, Record<string, string>> = {
   },
 };
 
-@Component({ selector: 'app-doc-api', templateUrl: './api.component.html', styleUrl: './api.component.scss', standalone: false })
+@Component({ selector: 'app-doc-api', templateUrl: './api.component.html', styleUrl: './api.component.scss', changeDetection: ChangeDetectionStrategy.Eager,
+ standalone: false })
 export class ApiDocComponent {
   constructor(public readonly language: LanguageService) {}
 

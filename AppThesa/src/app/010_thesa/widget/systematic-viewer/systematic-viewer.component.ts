@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 interface ThesaNode {
   id: string;
@@ -11,6 +11,7 @@ interface ThesaNode {
   selector: 'app-systematic-viewer',
   standalone: false,
   templateUrl: './systematic-viewer.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './systematic-viewer.component.scss',
 })
 export class SystematicViewerComponent {

@@ -18,6 +18,7 @@ interface GraphLink extends d3.SimulationLinkDatum<GraphNode> {
   selector: 'app-concept-grafo',
   templateUrl: './concept-grafo.component.html',
   styleUrl: './concept-grafo.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ConceptGrafoComponent implements OnInit, OnChanges {

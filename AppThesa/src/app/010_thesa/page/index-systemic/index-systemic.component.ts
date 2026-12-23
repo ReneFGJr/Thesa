@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../000_core/service/language.service';
-import { Component, SimpleChanges } from '@angular/core';
+import { Component, SimpleChanges, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
 import { ActivatedRoute } from '@angular/router';
@@ -24,6 +24,7 @@ type Data = { thesa?: string; topConcepts?: any[]; map: Node[]; time?: string };
   selector: 'app-index-systemic',
   templateUrl: './index-systemic.component.html',
   styleUrl: './index-systemic.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class IndexSystemicComponent {

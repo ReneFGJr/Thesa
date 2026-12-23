@@ -1,11 +1,12 @@
 import { ServiceThesaService } from './../../../000_core/service/service-thesa.service';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 
 @Component({
   selector: 'app-linkedata-edit',
   standalone: false,
   templateUrl: './linkedata-edit.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './linkedata-edit.component.scss',
 })
 export class LinkedataEditComponent {

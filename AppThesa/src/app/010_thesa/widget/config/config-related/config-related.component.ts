@@ -1,10 +1,11 @@
 import { ServiceThesaService } from './../../../../000_core/service/service-thesa.service';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-config-related',
   standalone: false,
   templateUrl: './config-related.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './config-related.component.scss',
 })
 export class ConfigRelatedComponent {

@@ -1,9 +1,10 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-skos-exactmath',
   standalone: false,
   templateUrl: './skos-exactmath.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './skos-exactmath.component.scss',
 })
 export class SkosExactmathComponent {

@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../000_core/service/language.service';
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { ActivatedRoute } from '@angular/router';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
@@ -23,6 +23,7 @@ interface ThesaTermItem {
   selector: 'app-terms-page',
   templateUrl: './terms.component.html',
   styleUrl: './terms.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class TermsPageComponent implements OnInit {

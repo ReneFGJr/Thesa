@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { AuthService } from '../../000_core/service/auth.service';
 import { Router } from '@angular/router';
 import { ServiceThesaService } from '../../000_core/service/service-thesa.service';
@@ -8,6 +8,7 @@ import { environment } from '../../../environments/environment';
     selector: 'app-logout',
     templateUrl: './logout.component.html',
     styleUrl: './logout.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class LogoutComponent {

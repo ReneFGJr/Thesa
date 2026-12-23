@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../000_core/service/language.service';
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { FormArray, FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
@@ -8,6 +8,7 @@ import { ServiceStorageService } from '../../../000_core/service/service-storage
   selector: 'app-concept-create',
   templateUrl: './concept-create.component.html',
   styleUrl: './concept-create.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ConceptCreateComponent {

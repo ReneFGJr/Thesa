@@ -1,5 +1,5 @@
 import { language } from './../../../../../language/language_pt';
-import { Component, EventEmitter, Input, Output, output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, output, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../../000_core/service/service-storage.service';
@@ -9,6 +9,7 @@ import { PainelService } from '../../../../000_core/service/painel.service';
 @Component({
     selector: 'app-term-input',
     templateUrl: './term-input.component.html',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class TermInputComponent {

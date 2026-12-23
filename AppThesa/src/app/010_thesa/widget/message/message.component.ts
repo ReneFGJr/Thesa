@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-message',
   standalone: false,
   templateUrl: './message.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './message.component.scss'
 })
 export class MessageComponent {

@@ -103,7 +103,7 @@
                 </div>
                 <div class="col-12 col-lg-3 col-md-4 col-sm-4">
                   <app-video-play-show
-                    [medias]="dataConcept?.medias"
+                    [medias]="$safeNavigationMigration(dataConcept?.medias)"
                   ></app-video-play-show>
                 </div>
               </div>
@@ -177,7 +177,7 @@
     >
       <app-term-attribut-label
         [editMode]="editMode"
-        [terms]="terms?.Terms"
+        [terms]="$safeNavigationMigration(terms?.Terms)"
         [actionCV]="actionAC"
         [conceptID]="conceptID"
         [thesaID]="thesaID"
@@ -197,7 +197,7 @@
       <app-concept-relation
         [editMode]="editMode"
         [actionCV] ="actionAC"
-        [terms]="terms?.Terms"
+        [terms]="$safeNavigationMigration(terms?.Terms)"
         [conceptID]="conceptID"
         [thesaID]="thesaID"
         (actionAC)="action($event)"

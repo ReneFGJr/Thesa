@@ -4,8 +4,8 @@
       *ngIf="!data?.topConcept"
       (action)="action($event)"
       [thesaID]="data.c_th"
-      [termID]="data?.c_concept"
-      [terms]="data?.broader"
+      [termID]="$safeNavigationMigration(data?.c_concept)"
+      [terms]="$safeNavigationMigration(data?.broader)"
       [label]="'broader'"
       [editMode]="editMode"
     ></app-term-label>
@@ -14,8 +14,8 @@
     <app-term-label *ngIf="data"
       (action)="action($event)"
       [thesaID]="data.c_th"
-      [termID]="data?.c_concept"
-      [terms]="data?.narrow"
+      [termID]="$safeNavigationMigration(data?.c_concept)"
+      [terms]="$safeNavigationMigration(data?.narrow)"
       [label]="'narrow'"
       [editMode]="editMode"
     ></app-term-label>
@@ -23,8 +23,8 @@
     <app-term-label
       (action)="action($event)"
       [thesaID]="data.c_th"
-      [termID]="data?.c_concept"
-      [terms]="data?.relations"
+      [termID]="$safeNavigationMigration(data?.c_concept)"
+      [terms]="$safeNavigationMigration(data?.relations)"
       [label]="'related'"
       [editMode]="editMode"
     ></app-term-label>

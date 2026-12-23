@@ -3,7 +3,7 @@
     <div *ngFor="let lang of languagesFormArray.controls; let i = index" [formGroupName]="i">
       <label>
         <input type="checkbox" formControlName="checked" />
-        {{ languageLabel(lang.get('code')?.value, lang.get('label')?.value) }}
+        {{ languageLabel($safeNavigationMigration(lang.get('code')?.value), $safeNavigationMigration(lang.get('label')?.value)) }}
       </label>
     </div>
   </div>

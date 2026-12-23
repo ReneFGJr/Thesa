@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { AuthService } from '../../000_core/service/auth.service';
 import { ServiceThesaService } from '../../000_core/service/service-thesa.service';
@@ -7,6 +7,7 @@ import { ServiceThesaService } from '../../000_core/service/service-thesa.servic
     selector: 'app-forget-password',
     templateUrl: './forget-password.component.html',
     styleUrls: ['./forget-password.component.scss'],
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ForgetPasswordComponent {
