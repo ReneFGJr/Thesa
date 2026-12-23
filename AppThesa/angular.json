@@ -89,6 +89,7 @@
               ]
             },
             "development": {
+              "baseHref": "/AppThesa/",
               "optimization": false,
               "extractLicenses": false,
               "sourceMap": true
