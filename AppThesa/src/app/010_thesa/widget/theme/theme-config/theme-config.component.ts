@@ -1,9 +1,10 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-theme-config',
   standalone: false,
   templateUrl: './theme-config.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './theme-config.component.scss',
 })
 export class ThemeConfigComponent {

@@ -1,12 +1,13 @@
 import { LanguageService } from '../../../../000_core/service/language.service';
 import { typeTranslations, ThesaTypeText } from './type-translations';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 
 @Component({
   selector: 'app-config-type',
   templateUrl: './config-type.component.html',
   styleUrl: './config-type.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ConfigTypeComponent {

@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../../000_core/service/language.service';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup } from '@angular/forms';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../../000_core/service/service-storage.service';
@@ -8,6 +8,7 @@ import { ServiceStorageService } from '../../../../000_core/service/service-stor
     selector: 'app-form-textarea',
     templateUrl: './form-textarea.component.html',
     styleUrl: './form-textarea.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class FormTextareaComponent {

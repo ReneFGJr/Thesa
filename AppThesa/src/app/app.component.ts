@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { AuthService } from './000_core/service/auth.service';
 import { ServiceThesaService } from './000_core/service/service-thesa.service';
 
@@ -6,6 +6,7 @@ import { ServiceThesaService } from './000_core/service/service-thesa.service';
     selector: 'app-root',
     templateUrl: './app.component.html',
     styleUrl: './app.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AppComponent {

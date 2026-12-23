@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../000_core/service/language.service';
-import { Component, Input, OnInit, OnChanges, SimpleChanges } from '@angular/core';
+import { Component, Input, OnInit, OnChanges, SimpleChanges, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
 
@@ -7,6 +7,7 @@ import { ServiceStorageService } from '../../../000_core/service/service-storage
   selector: 'app-th-show',
   templateUrl: './th-show.component.html',
   styleUrl: './th-show.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class ThShowComponent implements OnInit, OnChanges {

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { AuthService } from '../../000_core/service/auth.service';
 import { Router } from '@angular/router';
@@ -9,6 +9,7 @@ import { environment } from '../../../environments/environment';
     selector: 'app-social-signin',
     templateUrl: './signin.component.html',
     styleUrl: './signin.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SigninComponent {

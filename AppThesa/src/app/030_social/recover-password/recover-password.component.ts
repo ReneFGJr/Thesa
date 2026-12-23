@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { AbstractControl, FormBuilder, FormGroup, ValidationErrors, ValidatorFn, Validators } from '@angular/forms';
 import { AuthService } from '../../000_core/service/auth.service';
 import { ServiceThesaService } from '../../000_core/service/service-thesa.service';
@@ -7,6 +7,7 @@ import { ServiceThesaService } from '../../000_core/service/service-thesa.servic
     selector: 'app-recover-password',
     templateUrl: './recover-password.component.html',
     styleUrl: './recover-password.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class RecoverPasswordComponent {

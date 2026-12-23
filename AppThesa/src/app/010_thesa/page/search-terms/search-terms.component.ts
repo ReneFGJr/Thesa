@@ -1,4 +1,4 @@
-import { Component, OnInit } from '@angular/core';
+import { Component, OnInit, ChangeDetectionStrategy } from '@angular/core';
 import { Router } from '@angular/router';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
 import { AuthService } from '../../../000_core/service/auth.service';
@@ -12,6 +12,7 @@ declare var bootstrap: any;
   selector: 'app-search-terms',
   templateUrl: './search-terms.component.html',
   styleUrl: './search-terms.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false
 })
 export class SearchTermsComponent implements OnInit {

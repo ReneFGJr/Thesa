@@ -1,4 +1,4 @@
-import { Component, Input, OnInit, OnDestroy } from '@angular/core';
+import { Component, Input, OnInit, OnDestroy, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../service/service-thesa.service';
 import { ServiceStorageService } from '../service/service-storage.service';
 import { Router } from '@angular/router';
@@ -12,6 +12,7 @@ declare var bootstrap: any; // garante acesso à API JS do Bootstrap
   selector: 'app-navbar',
   templateUrl: './navbar.component.html',
   styleUrl: './navbar.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class NavbarComponent implements OnInit, OnDestroy {

@@ -1,4 +1,4 @@
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../000_core/service/service-storage.service';
 import { ActivatedRoute } from '@angular/router';
@@ -7,6 +7,7 @@ import { ActivatedRoute } from '@angular/router';
     selector: 'app-auth-page',
     templateUrl: './auth-page.component.html',
     styleUrl: './auth-page.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class AuthPageComponent {

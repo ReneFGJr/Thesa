@@ -117,7 +117,7 @@
     <!-- Conteúdo do painel -->
     <app-concept-create
       [thesaID]="thesa"
-      [termListCandidate]="termListCandidate?.Terms"
+      [termListCandidate]="$safeNavigationMigration(termListCandidate?.Terms)"
       (actionAC)="actionACfcn($event)"
     ></app-concept-create>
   </div>

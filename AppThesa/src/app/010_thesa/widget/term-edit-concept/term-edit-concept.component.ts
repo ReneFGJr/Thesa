@@ -1,10 +1,11 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 
 @Component({
   selector: 'app-term-edit-concept',
   standalone: false,
   templateUrl: './term-edit-concept.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './term-edit-concept.component.scss',
 })
 export class TermEditConceptComponent {

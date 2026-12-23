@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../../000_core/service/language.service';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../../000_core/service/service-storage.service';
 import { FormArray, FormBuilder, FormGroup } from '@angular/forms';
@@ -8,6 +8,7 @@ import { FormArray, FormBuilder, FormGroup } from '@angular/forms';
     selector: 'app-config-language',
     templateUrl: './config-language.component.html',
     styleUrl: './config-language.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ConfigLanguageComponent {

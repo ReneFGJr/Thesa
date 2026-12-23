@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { LanguageService } from '../../../../000_core/service/language.service';
@@ -7,6 +7,7 @@ import { LanguageService } from '../../../../000_core/service/language.service';
     selector: 'app-config-members',
     templateUrl: './config-members.component.html',
     styleUrl: './config-members.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class ConfigMembersComponent {

@@ -1,4 +1,4 @@
-import { Component, EventEmitter, Input, Output } from '@angular/core';
+import { Component, EventEmitter, Input, Output, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../../000_core/service/service-storage.service';
 import { LanguageService } from '../../../../000_core/service/language.service';
@@ -6,6 +6,7 @@ import { LanguageService } from '../../../../000_core/service/language.service';
 @Component({
   selector: 'app-term-label',
   templateUrl: './term-label.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class TermLabelComponent {

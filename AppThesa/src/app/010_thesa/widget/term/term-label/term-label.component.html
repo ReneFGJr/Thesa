@@ -92,7 +92,7 @@
         (label != 'prefLabel' || (label == 'prefLabel' && terms.length > 1))
       "
       class="bi bi-trash ms-2 link"
-      (click)="deleteItem(term?.idReg, label)"
+      (click)="deleteItem($safeNavigationMigration(term?.idReg), label)"
       style="color: #fbb"
     ></i>
 

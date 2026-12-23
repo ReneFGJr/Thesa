@@ -1,5 +1,5 @@
 import { ServiceThesaService } from './../../000_core/service/service-thesa.service';
-import { Component } from '@angular/core';
+import { Component, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { AuthService } from '../../000_core/service/auth.service';
 import { Router } from '@angular/router';
@@ -8,6 +8,7 @@ import { Router } from '@angular/router';
     selector: 'app-signup',
     templateUrl: './signup.component.html',
     styleUrl: './signup.component.scss',
+    changeDetection: ChangeDetectionStrategy.Eager,
     standalone: false
 })
 export class SignupComponent {

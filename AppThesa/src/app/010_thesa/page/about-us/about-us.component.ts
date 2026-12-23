@@ -1,4 +1,4 @@
-import { Component, computed, inject } from '@angular/core';
+import { Component, computed, inject, ChangeDetectionStrategy } from '@angular/core';
 import { LanguageService } from '../../../000_core/service/language.service';
 import { aboutTranslations } from './about-translations';
 
@@ -6,6 +6,7 @@ import { aboutTranslations } from './about-translations';
   selector: 'app-about-us',
   standalone: false,
   templateUrl: './about-us.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './about-us.component.scss',
 })
 export class AboutUsComponent {

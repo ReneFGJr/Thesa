@@ -1,10 +1,11 @@
 import { ServiceThesaService } from './../../../../000_core/service/service-thesa.service';
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 
 @Component({
   selector: 'app-top-concept',
   templateUrl: './top-concept.component.html',
   styleUrl: './top-concept.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class TopConceptComponent {

@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, Input, ChangeDetectionStrategy } from '@angular/core';
 import { FormBuilder, FormGroup, Validators } from '@angular/forms';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 
@@ -11,6 +11,7 @@ interface Opcao {
   selector: 'app-concept-import-thesa',
   standalone: false,
   templateUrl: './concept-import-thesa.component.html',
+  changeDetection: ChangeDetectionStrategy.Eager,
   styleUrl: './concept-import-thesa.component.scss',
 })
 export class ConceptImportThesaComponent {

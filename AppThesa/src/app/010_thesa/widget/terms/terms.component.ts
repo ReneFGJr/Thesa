@@ -1,5 +1,5 @@
 import { LanguageService } from '../../../000_core/service/language.service';
-import { Component, ElementRef, EventEmitter, Input, Output, ViewChild } from '@angular/core';
+import { Component, ElementRef, EventEmitter, Input, Output, ViewChild, ChangeDetectionStrategy } from '@angular/core';
 import { ServiceThesaService } from '../../../000_core/service/service-thesa.service';
 import { ServiceStorageService } from '../../../000_core/service/service-storage.service';
 import { ActivatedRoute } from '@angular/router';
@@ -10,6 +10,7 @@ import { PainelService } from '../../../000_core/service/painel.service';
   selector: 'app-terms',
   templateUrl: './terms.component.html',
   styleUrl: './terms.component.scss',
+  changeDetection: ChangeDetectionStrategy.Eager,
   standalone: false,
 })
 export class TermsComponent {
